@@ -1,27 +1,27 @@
-<div align="center">
-
-# DEVARAKONDA ASHRESH KUMAR
-
-**Java Full-Stack Developer** · B.Tech CSE (2026), UCET, Mahatma Gandhi University · Hyderabad, India
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-ashreshdevarakonda.me-0969da?style=flat-square)](https://ashreshdevarakonda.me)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-ashresh1974-0a66c2?style=flat-square)](https://www.linkedin.com/in/ashresh1974/)
-[![Email](https://img.shields.io/badge/Email-dashreshkumar%40gmail.com-ea4335?style=flat-square)](mailto:dashreshkumar@gmail.com)
-
-<br />
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg" />
   <source media="(prefers-color-scheme: light)" srcset="light_mode.svg" />
-  <img alt="ashresh1974's GitHub profile" src="dark_mode.svg" />
+  <img alt="ashresh1974's GitHub profile" src="dark_mode.svg" width="100%" />
 </picture>
 
-</div>
+<div align="center">
 
 <br />
 
-| Focus Area | Craft & Tooling | Featured Work |
-| :--- | :--- | :--- |
-| **Backend & Architecture** | `Java` · `Spring Boot` · `Spring Security` · `REST APIs` | [JavaProjects](https://github.com/ashresh1974/JavaProjects) — Full-stack architecture & API templates |
-| **Core Foundations** | `Core Java` · `OOP` · `SQL` · `MySQL` | [Batch80-Corejava](https://github.com/ashresh1974/Batch80-Corejava) · [Java-Programs](https://github.com/ashresh1974/Java-Programs) |
-| **Frontend & Experience** | `React` · `JavaScript` · `HTML5` · `CSS3` | [ashresh1974.github.io](https://github.com/ashresh1974/ashresh1974.github.io) — [ashreshdevarakonda.me](https://ashreshdevarakonda.me) |
+[![Portfolio](https://img.shields.io/badge/Portfolio-ashreshdevarakonda.me-18181b?style=for-the-badge&logo=googlechrome&logoColor=c5ff4a)](https://ashreshdevarakonda.me)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-ashresh1974-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ashresh1974/)
+[![Projects](https://img.shields.io/badge/Projects-GitHub_Repos-24292f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ashresh1974?tab=repositories)
+[![Email](https://img.shields.io/badge/Email-dashreshkumar%40gmail.com-18181b?style=for-the-badge&logo=gmail&logoColor=ea4335)](mailto:dashreshkumar@gmail.com)
+
+<br />
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+</div>
